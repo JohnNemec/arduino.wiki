@@ -8,6 +8,6 @@
 
 ![Pin Setup](images/ballbuzz1.JPG)
 
-![Breadboard Setup](https://photos.app.goo.gl/lv6QPgP4wqFUokfl1)
+![Breadboard Setup](images/ballbuzz2.JPG)
 
-![Tilt Ball Switch and Active Buzzer Setup](https://photos.app.goo.gl/OTwevfyjcQK7667l1)
+![Tilt Ball Switch and Active Buzzer Setup](images/ballbuzz3.JPG)
