@@ -6,7 +6,7 @@
 * Connect F-M Dupont Wire from GND and pin 2 row on breadboard to Tilt Ball Switch. 
 * Run Code.
 
-https://photos.app.goo.gl/5Or8T1mP8NfrLZov1
+![Pin Setup](images/ballbuzz1.JPG)
 
 ![Breadboard Setup](https://photos.app.goo.gl/lv6QPgP4wqFUokfl1)
 
