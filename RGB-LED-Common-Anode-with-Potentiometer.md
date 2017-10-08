@@ -9,6 +9,8 @@ Next, the LED. I have the Common Anode type and everything assumes you do as wel
 
 That's it!!
 
+When run, the code will light up the RGB LED based upon the setting of the potentiometer. Turning 'more voltage' will change the color from red through white. Opening the Serial Monitor, and setting the baud to 9600, you should see the voltage amount as well as the selected color. The audio potentiometer seems pretty accurate, but distance between each color should allow for many other potentiometers. 
+
 ![Full View of Arduino and Breadboard](images/rgbledpot1.JPG)
 
 ![Audio Potentiometer with Soldered Wires](images/rgbledpot2.JPG)
