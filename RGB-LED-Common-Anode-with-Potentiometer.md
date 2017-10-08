@@ -1,12 +1,16 @@
-This project used a potentiometer ripped from an old CD Walkman, which includes 5 pins rather than the standard 3 (in the kits that I've seen). I began by soldering wires to the pot as shown in the pictures below. Using those wires, connect the GND and PWR to the breadboard ground and power rails. Finally, the center serial connector connects to the Arduino A0 pin. Don't forget to connect the breadboard power rails to the GND and 5v Arduino pins. 
+This project used a potentiometer ripped from an old CD Walkman, which includes 5 pins rather than the standard 3 (in the kits that I've seen). I began by soldering wires to the pot as shown in the pictures below. Using those wires, connect the GND and PWR to the breadboard ground and power rails. Finally, the center serial connector connects to the Arduino A0 pin. Don't forget to connect the breadboard power rails to the GND and 5v Arduino pins.
 
 Next, the LED. I have the Common Anode type and everything assumes you do as well.
 
-* Connect the long lead to the power rail. 
-* Connect the R, G, and B leads to a 330 resistor and then to PWM pins on the Arduino. I chose pins 11, 10, and 6 respectively 
+* Connect the long lead to the power rail.
+* Connect the R, G, and B leads to a 330 resistor and then to PWM pins on the Arduino. I chose pins 11, 10, and 6 respectively
 
-That's it!! 
+That's it!!
 
-Images 1
+![Full View of Arduino and Breadboard](images/rgbledpot1.JPG)
 
-Image 2
+![Audio Potentiometer with Soldered Wires](images/rgbledpot1.JPG)
+
+![Closer look at the breadboard wire setup](images/rgbledpot1.JPG)
+
+![Closer look at the Arduino wire setup](images/rgbledpot1.JPG)
