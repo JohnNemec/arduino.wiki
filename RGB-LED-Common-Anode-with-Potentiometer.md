@@ -9,8 +9,8 @@ That's it!!
 
 ![Full View of Arduino and Breadboard](images/rgbledpot1.JPG)
 
-![Audio Potentiometer with Soldered Wires](images/rgbledpot1.JPG)
+![Audio Potentiometer with Soldered Wires](images/rgbledpot2.JPG)
 
-![Closer look at the breadboard wire setup](images/rgbledpot1.JPG)
+![Closer look at the breadboard wire setup](images/rgbledpot3.JPG)
 
-![Closer look at the Arduino wire setup](images/rgbledpot1.JPG)
+![Closer look at the Arduino wire setup](images/rgbledpot4.JPG)
