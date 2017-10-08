@@ -7,7 +7,7 @@ Next, the LED. I have the Common Anode type and everything assumes you do as wel
 * Connect the long lead to the power rail.
 * Connect the R, G, and B leads to a 330 resistor and then to PWM pins on the Arduino. I chose pins 11, 10, and 6 respectively
 
-That's it!!
+That's it!! Take a look at the finished product https://youtu.be/LJK9u_PMehs 
 
 When run, the code will light up the RGB LED based upon the setting of the potentiometer. Turning 'more voltage' will change the color from red through white. Opening the Serial Monitor, and setting the baud to 9600, you should see the voltage amount as well as the selected color. The audio potentiometer seems pretty accurate, but distance between each color should allow for many other potentiometers. 
 
